@@ -10,9 +10,9 @@ export default function RootLayout() {
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
-        {/* Main screen - points to home.tsx */}
+        {/* Main screen - points to Home.tsx */}
         <Stack.Screen 
-          name="home" 
+          name="Home" 
           options={{ 
             headerShown: false,
             title: 'Alarm Clock'
